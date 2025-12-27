@@ -1,0 +1,55 @@
+body {
+    background: #e8f0fe;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.calc-box {
+    width: 280px;
+    background: #1e1e2f;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.screen {
+    height: 60px;
+    background: #000;
+    color: #0f0;
+    font-size: 26px;
+    text-align: right;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 15px;
+}
+
+button {
+    height: 50px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ddd;
+}
+
+#equals {
+    background: #4caf50;
+    color: white;
+}
+
+#clear {
+    background: #f44336;
+    color: white;
+}
